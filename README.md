@@ -12,7 +12,7 @@ Connect Cursor, Copilot & Claude directly to Cheat Engine via MCP. **支持远�
 
 ### 使用场景
 
-- **笔记本 + 台式机**: 使用我的另一个项目：[CheatEngine-DMA](https://github.com/awaxiaoyu/CheatEngine-DMA)在轻薄本上运行DMA版本的 Cheat Engine，在台式机上用 Trae/Claude 远程控制轻薄本上运行的Cheat Engine
+- **笔记本 + 台式机**: 使用另一个项目：[CheatEngine-DMA](https://github.com/awaxiaoyu/CheatEngine-DMA)在轻薄本上运行DMA版本的 Cheat Engine，在台式机上用 Trae/Claude 远程控制轻薄本上运行的Cheat Engine
 - **团队协作**: 多人共享一台强大的游戏电脑进行逆向分析
 - **安全隔离**: 在虚拟机/沙盒中运行 Cheat Engine，通过远程连接操作
 
