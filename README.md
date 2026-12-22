@@ -1,5 +1,3 @@
-
-
 ﻿# Cheat Engine MCP Bridge - 远程版
 
 **如果觉得好用就给个star吧，谢谢喵**
