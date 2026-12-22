@@ -1,3 +1,5 @@
+
+
 ﻿# Cheat Engine MCP Bridge - 远程版
 
 **如果觉得好用就给个star吧，谢谢喵**
@@ -67,6 +69,7 @@ pip install -r MCP_Server/requirements.txt
 pip install pywin32
 
 # 1. 启动 Cheat Engine
+# ⚠️ 重要：CE 设置 → Extra → 取消勾选 "Query memory region routines"，防止扫描时蓝屏
 # 2. 加载 MCP_Server/ce_mcp_bridge.lua
 # 3. 可选：启用 token 认证（服务端和客户端必须一致）
 set CE_BRIDGE_TOKEN=change-me
